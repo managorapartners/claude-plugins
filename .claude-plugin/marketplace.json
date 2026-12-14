@@ -1,0 +1,20 @@
+{
+  "name": "managora",
+  "description": "Managora plugins for Claude: Spanish procedures, taxes and property, with Managora's read-only connector.",
+  "owner": {
+    "name": "Managora Gestion SL",
+    "url": "https://managora.net"
+  },
+  "plugins": [
+    {
+      "name": "managora-spain-inheritance-tax",
+      "source": "./managora-spain-inheritance-tax",
+      "description": "Find which Spanish procedures and tax forms apply after a death or a gift involving Spain, for residents and non-residents, with documents, deadlines, official fees and authorities from Managora's catalog."
+    },
+    {
+      "name": "managora-spain-non-residents",
+      "source": "./managora-spain-non-residents",
+      "description": "Find which Spanish tax forms and procedures apply when you live abroad and own, rent out, buy or sell property in Spain, or move your tax residence to or from Spain, with documents, deadlines, official fees and authorities from Managora's catalog."
+    }
+  ]
+}

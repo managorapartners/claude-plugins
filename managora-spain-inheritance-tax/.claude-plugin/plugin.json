@@ -8,6 +8,7 @@
     "url": "https://managora.net"
   },
   "homepage": "https://managora.net/en/apps-ia",
+  "repository": "https://github.com/managorapartners/claude-plugins",
   "license": "MIT",
   "icon": "./icon.png",
   "documentationUrl": "https://managora.net/en/apps-ia",
