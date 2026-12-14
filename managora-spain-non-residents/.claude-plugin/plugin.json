@@ -1,0 +1,29 @@
+{
+  "name": "managora-spain-non-residents",
+  "displayName": "Managora: Spain for Non-Residents (Taxes and Property)",
+  "description": "Find which Spanish tax forms and procedures apply when you live abroad and own, rent out, buy or sell property in Spain, or move your tax residence to or from Spain, with documents, deadlines, official fees and authorities from Managora's catalog.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Managora Gestion SL",
+    "url": "https://managora.net"
+  },
+  "homepage": "https://managora.net/en/apps-ia",
+  "license": "MIT",
+  "icon": "./icon.png",
+  "documentationUrl": "https://managora.net/en/apps-ia",
+  "supportUrl": "https://managora.net/contacto",
+  "privacyPolicyUrl": "https://managora.net/privacidad#apps-ia",
+  "termsOfServiceUrl": "https://managora.net/terminos",
+  "keywords": [
+    "spain",
+    "non-resident",
+    "modelo 210",
+    "modelo 211",
+    "property",
+    "rental income",
+    "capital gains",
+    "tax representative",
+    "beckham law",
+    "exit tax"
+  ]
+}

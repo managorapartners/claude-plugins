@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "managora": {
+      "type": "http",
+      "url": "https://managora.net/mcp/claude"
+    }
+  }
+}

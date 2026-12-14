@@ -1,0 +1,29 @@
+{
+  "name": "managora-spain-inheritance-tax",
+  "displayName": "Managora: Spanish Inheritance and Gift Tax",
+  "description": "Find which Spanish procedures and tax forms apply after a death or a gift involving Spain, for residents and non-residents, with documents, deadlines, official fees and authorities from Managora's catalog.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Managora Gestion SL",
+    "url": "https://managora.net"
+  },
+  "homepage": "https://managora.net/en/apps-ia",
+  "license": "MIT",
+  "icon": "./icon.png",
+  "documentationUrl": "https://managora.net/en/apps-ia",
+  "supportUrl": "https://managora.net/contacto",
+  "privacyPolicyUrl": "https://managora.net/privacidad#apps-ia",
+  "termsOfServiceUrl": "https://managora.net/terminos",
+  "keywords": [
+    "spain",
+    "inheritance",
+    "inheritance tax",
+    "gift tax",
+    "modelo 650",
+    "modelo 651",
+    "plusvalia",
+    "heirs",
+    "estate",
+    "non-resident"
+  ]
+}
